@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SmileCare Dental Clinic provides friendly dental consultations and care. Contact us to request an appointment.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#079eaa">
+  <title>SmileCare Dental Clinic | Friendly Dental Care</title>
+  <link rel="canonical" href="https://YOUR-DOMAIN.example/">
+  <style>
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,sans-serif;color:#183b49;background:#f6fbfc}
+    header{background:#fff;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5;box-shadow:0 2px 12px #123e4c12}
+    .logo{font-size:24px;font-weight:800;color:#079eaa}nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:#234653;text-decoration:none;font-weight:700}
+    .hero{padding:75px 7%;background:linear-gradient(110deg,#d9f6f5,#f4ffff);display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:36px}
+    .hero h1{font-size:clamp(36px,5vw,58px);line-height:1.08;margin:0 0 18px;color:#124d5c}.hero p{line-height:1.8;color:#52717a;font-size:17px}
+    .hero img{width:100%;border-radius:24px;object-fit:cover;max-height:390px}.btn{display:inline-block;background:#079eaa;color:white;padding:14px 23px;border-radius:30px;text-decoration:none;border:0;font-weight:700;cursor:pointer}
+    section{padding:64px 7%;text-align:center}h2{font-size:32px;margin:0 0 14px;color:#124d5c}.subtitle{color:#64818a;margin:0 auto 32px;line-height:1.7;max-width:680px}
+    .about{background:#e6f7f6;line-height:1.9}.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;text-align:left}
+    .card{background:white;padding:25px;border-radius:18px;box-shadow:0 5px 20px #dcebed}.card h3{margin:12px 0;color:#079eaa}.icon{font-size:35px}
+    form{max-width:540px;margin:auto;background:white;padding:28px;border-radius:18px;text-align:left;box-shadow:0 5px 20px #dcebed}
+    input,select,textarea{width:100%;padding:13px;margin:9px 0;border:1px solid #cbdfe1;border-radius:8px;font:inherit}textarea{min-height:95px;resize:vertical}form button{width:100%;font-size:16px}
+    footer{background:#123e4c;color:white;text-align:center;padding:30px 7%;line-height:1.9}footer h2{color:white}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:50px}.hero img{max-height:280px}header{position:static}nav{gap:12px}}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Dentist",
+    "name":"SmileCare Dental Clinic",
+    "description":"Friendly dental consultations and care.",
+    "url":"https://YOUR-DOMAIN.example/",
+    "telephone":"+91-ADD-PHONE-NUMBER",
+    "address":{
+      "@type":"PostalAddress",
+      "streetAddress":"ADD-CLINIC-ADDRESS",
+      "addressLocality":"ADD-CITY",
+      "addressRegion":"Tamil Nadu",
+      "addressCountry":"IN"
+    }
+  }
+  </script>
+</head>
+<body>
+<header>
+  <div class="logo">🦷 SmileCare</div>
+  <nav aria-label="Main navigation">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#booking">Appointment</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+<main>
+  <div class="hero" id="home">
+    <div><h1>Your Smile,<br>Our Priority!</h1>
+      <p>Welcome to SmileCare Dental Clinic. Explore our dental services and contact us to request an appointment.</p>
+      <a class="btn" href="#booking">Request an Appointment</a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=1000" alt="Modern dental clinic">
+  </div>
+  <section id="about" class="about">
+    <h2>About SmileCare</h2>
+    <p>We aim to make dental visits comfortable and clear. Contact our clinic to discuss your dental care needs and available treatments.</p>
+  </section>
+  <section id="services">
+    <h2>Our Dental Services</h2><p class="subtitle">Ask our dental team about suitable care for your needs.</p>
+    <div class="services">
+      <article class="card"><div class="icon">🦷</div><h3>Teeth Cleaning</h3><p>Professional cleaning and oral hygiene care.</p></article>
+      <article class="card"><div class="icon">✨</div><h3>Teeth Whitening</h3><p>Consultation about cosmetic whitening options.</p></article>
+      <article class="card"><div class="icon">😁</div><h3>Braces</h3><p>Orthodontic consultation for teeth alignment.</p></article>
+      <article class="card"><div class="icon">🩺</div><h3>Root Canal</h3><p>Dental examination and root canal consultation.</p></article>
+      <article class="card"><div class="icon">🪥</div><h3>General Checkup</h3><p>Routine dental checkups and preventive care.</p></article>
+      <article class="card"><div class="icon">💙</div><h3>Dental Implants</h3><p>Consultation about tooth replacement options.</p></article>
+    </div>
+  </section>
+  <section id="booking" class="about">
+    <h2>Request an Appointment</h2><p class="subtitle">This form is a demo until connected to a booking service.</p>
+    <form onsubmit="event.preventDefault();alert('Demo only: this request has not been sent. Please call the clinic to book.');">
+      <label for="name">Your name</label><input id="name" type="text" placeholder="Your Name" required>
+      <label for="phone">Phone number</label><input id="phone" type="tel" placeholder="Your Phone Number" required>
+      <label for="service">Choose a service</label>
+      <select id="service" required><option value="">Select Service</option><option>Teeth Cleaning</option><option>Teeth Whitening</option><option>Braces</option><option>Root Canal</option><option>General Checkup</option><option>Dental Implants</option></select>
+      <label for="date">Preferred date</label><input id="date" type="date" required>
+      <button class="btn" type="submit">Send Request</button>
+    </form>
+  </section>
+</main>
+<footer id="contact">
+  <h2>SmileCare Dental Clinic</h2>
+  <p>Healthy smiles begin with good care.</p>
+  <p>Address: Add your clinic address here</p>
+  <p>Phone: Add your clinic phone number here</p>
+  <p>© 2026 SmileCare Dental Clinic</p>
+</footer>
+</body>
+</html>
